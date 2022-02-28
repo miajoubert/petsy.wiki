@@ -1,0 +1,1 @@
+![DB Schema](https://github.com/miajoubert/etsy/<<FILE LOCATION & NAME HERE>>)
