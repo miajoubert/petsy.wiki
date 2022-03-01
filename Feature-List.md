@@ -9,6 +9,7 @@
 ## Shopping Cart
 - See cart
 - Edit cart
+- Submit cart
 
 ## Comments/reviews
 - See comments/reviews
