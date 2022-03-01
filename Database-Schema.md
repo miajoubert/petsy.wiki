@@ -3,46 +3,56 @@
 
 # DB Schema
 
-table users {
-  id integer pk
-  name string
-  email string
-  hashed_password string
-  created_at timestamp
-}
+# Users
 
-table products {
-  id integer pk
-  seller_id integer
-  name string
-  image_url text
-  description text
-  price float
-  category_id integer
-  created_at timestamp
-  updated_at timestamp
-}
+| Column Name | Data Type | Details |
+| ------------- | ------------- | ------- |        
+| id | integer | not null, pk |
+| name | string | maxLength: 30, not null, unique |
+| email | string | maxLength: 30, not null, unique |
+| hashedPassword | string | maxLength: 30, not null |
+| createdAt | timestamp | not null |
+| updatedAt | timestamp | not null | 
 
-table reviews {
-  id integer pk
-  buyer_id integer
-  product_id integer
-  review text
-  rating integer
-  created_at timestamp
-  updated_at timestamp
-}
+## products
 
-table categories {
-  id integer pk
-  name string
-}
+| Column Name | Data Type | Details |
+| ------------- | ------------- | ------- |        
+| id | integer | not null, pk |
+| seller_id | integer | not null, fk |
+| name | string | not null |
+| image_url | text | not null |
+| description | text | not null |
+| price | float | not null |
+| createdAt | timestamp | not null |
+| updatedAt | timestamp | not null |
 
-table orders {
-  id integer pk
-  buyer_id integer
-  product_id integer
-  quantity integer
-  created_at timestamp
-  updated_at timestamp
-}
+# Reviews
+
+| Column Name | Data Type | Details |
+| ------------- | ------------- | ------- |        
+| id | integer | not null, pk |
+| buyer_id | integer | not null, fk |
+| product_id | integer | not null, fk |
+| review | text | not null |
+| rating | integer | not null |
+| createdAt| timestamp | not null |
+| updatedAt | timestamp | not null |
+
+# Categories
+
+| Column Name | Data Type | Details |
+| ------------- | ------------- | ------- |        
+| id | integer | not null, pk |
+| name | string | not null |
+
+# Orders
+
+| Column Name | Data Type | Details |
+| ------------- | ------------- | ------- |        
+| id | integer | not null, pk |
+| buyer_id | integer | not null, fk |
+| product_id | integer | not null, fk |
+| quantity | integer| not null |
+| createdAt| timestamp | not null |
+| updatedAt | timestamp | not null |
