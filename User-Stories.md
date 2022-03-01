@@ -9,6 +9,8 @@
 ## 2. Shopping Cart
 * As a user, I want to be able to add items to my cart, so that I can purchase them.
 * As a user, I want to be able to remove items from my cart, so that I can choose to not purchase previously-added items.
+* As a user, I want to be able to submit my cart to create a new order so that I can "purchase" the items listed.
+* Once my cart is submitted, the cart will clear out and I will be provided with an order number.
 
 ## 3. Comments/reviews
 * As a user, I want to be able to see comments/reviews on products so I can see how other buyers rate the product.
