@@ -9,7 +9,7 @@
 | Column Name     | Data Type | Details                         |
 | --------------- | --------- | ------------------------------- |        
 | id              | integer   | not null, pk                    |
-| name            | string    | maxLength: 30, not null, unique |
+| name            | string    | maxLength: 30, not null         |
 | email           | string    | maxLength: 30, not null, unique |
 | hashed_password | string    | maxLength: 30, not null         |
 | created_at      | timestamp | not null                        |
