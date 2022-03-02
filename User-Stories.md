@@ -1,7 +1,7 @@
 # Petsy User Stories
 
 ## Authorization
-* As an authorized user, I will see buttons to LOG IN or SIGN UP.
+* As an unauthorized user, I will see buttons to LOG IN or SIGN UP.
 * As an unauthorized user, I will be able to see products and comments/reviews, but unable to mark "Favorites," or post comments/reviews.
 * As an unauthorized user, if I try to add items to my cart or create new comments/reviews, I will be prompted to log in or sign up.
 * As an authorized user, I  will see buttons to MY ACCOUNT and to LOG OUT.
