@@ -1,4 +1,5 @@
-![image](https://user-images.githubusercontent.com/90011085/156266684-48d61da7-9856-4d08-8fb4-50595278aece.png)
+![image](https://user-images.githubusercontent.com/90011085/156270142-cbd73a95-7a1c-435b-b6d1-8ff8146509b6.png)
+
 
 
 # DB Schema
@@ -56,3 +57,27 @@
 | quantity | integer| not null |
 | createdAt| timestamp | not null |
 | updatedAt | timestamp | not null |
+
+# Shopping Cart
+
+| Column Name | Data Type | Details |
+| ------------- | ------------- | ------- |        
+| id | integer | not null, pk |
+| product_id | integer| not null, fk |
+| createdAt| timestamp | not null |
+| updatedAt | timestamp | not null |
+
+Ref: "users"."id" < "products"."seller_id"
+
+Ref: "users"."id" < "reviews"."buyer_id"
+
+Ref: "products"."id" < "reviews"."product_id"
+
+Ref: "categories"."id" < "products"."category_id"
+
+Ref: "orders"."product_id" < "products"."id"
+
+Ref: "orders"."buyer_id" < "users"."id"
+
+Ref: "shopping_cart"."product_id" < "products"."id"
+
