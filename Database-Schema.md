@@ -43,7 +43,7 @@
 | updatedAt | timestamp | not null |
 
 * `buyer_id` references `user.id`
-* `product_id` references `product.id
+* `product_id` references `product.id`
 
 # Categories
 
