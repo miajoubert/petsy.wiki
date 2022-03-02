@@ -67,6 +67,9 @@
 | createdAt| timestamp | not null |
 | updatedAt | timestamp | not null |
 
+
+# Relationships
+
 Ref: "users"."id" < "products"."seller_id"
 
 Ref: "users"."id" < "reviews"."buyer_id"
