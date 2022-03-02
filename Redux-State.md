@@ -1,5 +1,7 @@
 ## Petsy Redux State
 
+## Petsy Redux State
+
 ```javascript
 {
    users: {
@@ -54,7 +56,35 @@
    categories: {
       1: {
          id: 1,
-         name: "",
+         name: "Bowls & Feeders",
+      },
+      2: {
+         id: 2,
+         name: "Cat Food",
+      },
+      3: {
+         id: 3,
+         name: "Cat Litter",
+      },
+      4: {
+         id: 4,
+         name: "Cat Toys",
+      },
+      5: {
+         id: 5,
+         name: "Clothing & Accessories",
+      },
+      6: {
+         id: 6,
+         name: "Dog Food",
+      },
+      7: {
+         id: 7,
+         name: "Dog Toys",
+      },
+      8: {
+         id: 8,
+         name: "Grooming",
       },
    },
    shopping_cart: {
