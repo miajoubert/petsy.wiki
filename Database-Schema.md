@@ -28,6 +28,8 @@
 | createdAt | timestamp | not null |
 | updatedAt | timestamp | not null |
 
+* `seller_id` references `user.id`
+
 # Reviews
 
 | Column Name | Data Type | Details |
@@ -39,6 +41,9 @@
 | rating | integer | not null |
 | createdAt| timestamp | not null |
 | updatedAt | timestamp | not null |
+
+* `buyer_id` references `user.id`
+* `product_id` references `product.id
 
 # Categories
 
@@ -58,6 +63,9 @@
 | createdAt| timestamp | not null |
 | updatedAt | timestamp | not null |
 
+* `buyer_id` references `user.id`
+* `product_id` references `product.id`
+
 # Shopping Cart
 
 | Column Name | Data Type | Details |
@@ -67,20 +75,5 @@
 | createdAt| timestamp | not null |
 | updatedAt | timestamp | not null |
 
-
-# Relationships
-
-Ref: "users"."id" < "products"."seller_id"
-
-Ref: "users"."id" < "reviews"."buyer_id"
-
-Ref: "products"."id" < "reviews"."product_id"
-
-Ref: "categories"."id" < "products"."category_id"
-
-Ref: "orders"."product_id" < "products"."id"
-
-Ref: "orders"."buyer_id" < "users"."id"
-
-Ref: "shopping_cart"."product_id" < "products"."id"
+* `product_id` references `product.id`
 
