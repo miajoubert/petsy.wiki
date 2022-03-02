@@ -1,4 +1,5 @@
-![image](https://user-images.githubusercontent.com/90011085/156270142-cbd73a95-7a1c-435b-b6d1-8ff8146509b6.png)
+![image](https://user-images.githubusercontent.com/90011085/156271744-00fe92c0-0be2-4664-a9bc-229c8c8b74df.png)
+
 
 
 
@@ -77,3 +78,12 @@
 
 * `product_id` references `product.id`
 
+# Association Table
+
+| Column Name | Data Type | Details |
+| ------------- | ------------- | ------- |        
+| product_id | integer | not null, fk |
+| shopping_cart_id | integer| not null, fk |
+
+* `product_id` references `product.id`
+* `shopping_cart_id` references `shopping_cart.id`
