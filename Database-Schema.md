@@ -1,4 +1,5 @@
-![image](https://user-images.githubusercontent.com/90011085/156272684-77ab55f2-577b-4b45-add7-de31b436a73e.png)
+![image](https://user-images.githubusercontent.com/90011085/156466769-503f6fbf-2e94-4f58-bafc-b6e374fb4dd3.png)
+
 
 
 
@@ -79,7 +80,7 @@
 
 * `buyer_id` references `user.id`
 
-## Association Table
+## Cart Product
 
 | Column Name      | Data Type | Details      |
 | ---------------- | --------- | ------------ |        
