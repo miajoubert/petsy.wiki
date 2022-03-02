@@ -72,11 +72,8 @@
 | Column Name | Data Type | Details |
 | ------------- | ------------- | ------- |        
 | id | integer | not null, pk |
-| product_id | integer| not null, fk |
 | createdAt| timestamp | not null |
 | updatedAt | timestamp | not null |
-
-* `product_id` references `product.id`
 
 # Association Table
 
