@@ -15,7 +15,7 @@
 | createdAt | timestamp | not null |
 | updatedAt | timestamp | not null | 
 
-## products
+## Products
 
 | Column Name | Data Type | Details |
 | ------------- | ------------- | ------- |        
