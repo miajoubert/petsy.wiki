@@ -1,15 +1,7 @@
 # Petsy Front-end Routes
 
-## Login (modal)
-   - GET 
-   - POST
-
-## Signup (modal)
-   - GET
-   - POST
-
 ## Landing
-   - GET /
+   - GET /  (only show X amount of each category for example)
 
 ## Products
    - GET /products
@@ -18,13 +10,9 @@
    - PATCH /products/:id/edit
    - DELETE /products/:id
 
-## Reviews
-   - GET /products/:id/reviews
-   - POST /reviews/new
-   - GET /reviews/:id
-   - PATCH /reviews/:id/edit
-   - DELETE /reviews/:id
-
 ## Categories
-   - GET /categories
    - GET /categories/:id
+
+## Search results
+   - GET /results
+   - GET /results/nonefound
