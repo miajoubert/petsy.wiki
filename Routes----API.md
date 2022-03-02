@@ -10,6 +10,6 @@
 
 ## Reviews
    - GET /products/:id/reviews
-   - POST /reviews/new
+   - POST /products/:id/reviews/new
    - PATCH /reviews/:id/edit
    - DELETE /reviews/:id
