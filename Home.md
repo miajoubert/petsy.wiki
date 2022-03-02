@@ -6,6 +6,9 @@ List of tables that will be used in the database
 ## [Feature List](https://github.com/miajoubert/petsy/wiki/Feature-List)
 List of features needed for the minimum viable product
 
+## [Redux State](https://github.com/miajoubert/petsy/wiki/Redux-State)
+List of Redux State
+
 ## [API Routes](https://github.com/miajoubert/petsy/wiki/Routes----API)
 List of API routes that dynamically update pages
 
