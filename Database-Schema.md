@@ -60,14 +60,11 @@
 | Column Name | Data Type | Details      |
 | ----------- | --------- | ------------ |        
 | id          | integer   | not null, pk |
-| buyer_id    | integer   | not null, fk |
-| product_id  | integer   | not null, fk |
-| quantity    | integer   | not null     |
+| shopping_cart_id | integer  | not null, fk |
 | created_at  | timestamp | not null     |
 | updated_at  | timestamp | not null     |
 
-* `buyer_id` references `user.id`
-* `product_id` references `product.id`
+* `shopping_cart_id` references `shopping_cart.id`
 
 ## Shopping Cart
 
