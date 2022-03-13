@@ -9,7 +9,7 @@ List of features needed for the minimum viable product
 ## [API Routes](https://github.com/miajoubert/petsy/wiki/API-Routes)
 List of API routes that dynamically update pages
 
-## [Frontend Routes](https://github.com/miajoubert/petsy/wiki/Routes-Frontend)
+## [Frontend Routes](https://github.com/miajoubert/petsy/wiki/Frontend-Routes)
 List of frontend routes that users can navigate through
 
 ## [Redux State](https://github.com/miajoubert/petsy/wiki/Redux-State)
