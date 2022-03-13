@@ -1,5 +1,3 @@
-# Petsy Wireframes
-
 ## Landing Page:
 <img width="1357" alt="Landing_Page" src="https://user-images.githubusercontent.com/87781597/156470429-11020950-32c7-462e-9f3c-b15242718e06.png">
 
