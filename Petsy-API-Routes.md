@@ -1,5 +1,3 @@
-# Petsy API Routes
-
 ## Login modal
    - GET 
    - POST
@@ -11,5 +9,5 @@
 ## Reviews
    - GET /products/:id/reviews
    - POST /products/:id/reviews/new
-   - PATCH /reviews/:id/edit
+   - PUT /reviews/:id/edit
    - DELETE /reviews/:id
