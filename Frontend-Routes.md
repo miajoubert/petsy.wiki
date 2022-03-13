@@ -1,13 +1,11 @@
-# Petsy Front-end Routes
-
 ## Landing
    - GET /  (only show X amount of each category for example)
 
 ## Products
    - GET /products
-   - POST /products/new
    - GET /products/:id
-   - PATCH /products/:id/edit
+   - POST /products/new
+   - PUT /products/:id/edit
    - DELETE /products/:id
 
 ## Categories
@@ -15,4 +13,3 @@
 
 ## Search results
    - GET /results
-   - GET /results/nonefound
