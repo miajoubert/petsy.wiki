@@ -1,7 +1,5 @@
 ## Petsy Redux State
 
-## Petsy Redux State
-
 ```javascript
 {
    users: {
