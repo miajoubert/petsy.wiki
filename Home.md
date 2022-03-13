@@ -6,7 +6,7 @@ List of tables that will be used in the database
 ## [Feature List](https://github.com/miajoubert/petsy/wiki/Feature-List)
 List of features needed for the minimum viable product
 
-## [API Routes](https://github.com/miajoubert/petsy/wiki/Routes----API)
+## [API Routes](https://github.com/miajoubert/petsy/wiki/API-Routes)
 List of API routes that dynamically update pages
 
 ## [Frontend Routes](https://github.com/miajoubert/petsy/wiki/Routes-Frontend)
