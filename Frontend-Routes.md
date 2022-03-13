@@ -1,5 +1,5 @@
 ## Landing
-   - GET /  (only show X amount of each category for example)
+   - GET /  (only show 5 items in each category)
 
 ## Products
    - GET /products
