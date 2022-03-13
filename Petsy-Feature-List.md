@@ -1,5 +1,3 @@
-# Petsy Feature List
-
 ## Product Listings
 - See products
 - Add product
