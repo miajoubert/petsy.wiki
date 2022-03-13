@@ -11,18 +11,14 @@
 - Edit cart
 - Submit cart
 
-## Comments/reviews
-- See comments/reviews
-- Add comments/reviews
-- Edit comments/reviews
-- Delete comments/reviews
+## Reviews
+- See reviews
+- Add reviews
+- Edit reviews
+- Delete reviews
 
 ## Search
-- Create search by item
+- Create search by item name or description
 
 ## Categories
 - Allow user to add pre-created categories to product listing
-
-## Favorites
-- Allow user to add product listing as favorite
-- Allow user to delete product listing as favorite
